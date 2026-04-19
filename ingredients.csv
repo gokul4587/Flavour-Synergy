@@ -1,0 +1,301 @@
+Ingredient,Glutamate_G,Nucleotide_I,Category,Region,Diet,Calories_100g,Protein_g,Carbs_g,Fat_g,Fiber_g,Sodium_mg
+Paneer,120,8,Protein,North Indian,Vegetarian,265,18.3,1.2,20.8,0.0,28
+Butter,12,1,Base,North Indian,Vegetarian,717,0.9,0.1,81.1,0.0,576
+Cream,15,1,Base,North Indian,Vegetarian,340,2.1,2.8,36.1,0.0,38
+Ghee,10,1,Base,North Indian,Vegetarian,900,0.0,0.0,99.5,0.0,0
+Naan Dough,18,2,Base,North Indian,Vegan,280,8.0,55.0,2.5,2.0,480
+Tandoori Masala,35,3,Spice,North Indian,Vegan,325,12.0,52.0,8.5,15.0,2100
+Kashmiri Chilli,38,2,Spice,North Indian,Vegan,314,15.0,50.0,9.0,28.0,76
+Garam Masala,32,3,Spice,North Indian,Vegan,379,14.0,50.0,12.0,22.0,56
+Chole (Chickpeas),75,6,Protein,North Indian,Vegan,164,8.9,27.4,2.6,7.6,24
+Rajma,80,8,Protein,North Indian,Vegan,127,8.7,22.8,0.5,6.4,2
+Mustard Oil,5,0,Base,North Indian,Vegan,884,0.0,0.0,100.0,0.0,0
+Fenugreek Leaves (Methi),28,2,Veggie,North Indian,Vegan,49,4.4,6.0,0.9,2.7,67
+Amchur,22,1,Spice,North Indian,Vegan,328,5.5,76.0,1.8,6.4,40
+Hing (Asafoetida),15,1,Spice,North Indian,Vegan,297,4.0,67.8,1.0,4.1,80
+Kalonji,20,1,Spice,North Indian,Vegan,345,16.0,44.0,14.0,12.0,88
+Shah Jeera,25,2,Spice,North Indian,Vegan,375,18.0,44.0,15.0,11.5,56
+Toor Dal,25,2,Protein,North Indian,Vegan,120,7.5,21.0,0.5,5.0,34
+Urad Dal,28,3,Protein,North Indian,Vegan,105,7.0,19.0,0.5,6.0,38
+Chana Dal,26,2,Protein,North Indian,Vegan,160,8.8,27.0,2.2,7.0,18
+Moong Dal,21,2,Protein,North Indian,Vegan,105,7.0,19.0,0.4,5.0,15
+Aloo (Potato),35,3,Veggie,North Indian,Vegan,77,2.0,17.0,0.1,2.2,6
+Palak (Spinach),40,3,Veggie,North Indian,Vegan,23,2.9,3.6,0.4,2.2,79
+Gobi (Cauliflower),30,2,Veggie,North Indian,Vegan,25,1.9,5.0,0.3,2.0,30
+Matar (Peas),55,4,Veggie,North Indian,Vegan,81,5.4,14.5,0.4,5.1,5
+Baingan (Eggplant),28,2,Veggie,North Indian,Vegan,25,1.0,5.9,0.2,3.0,2
+Lauki (Bottle Gourd),20,1,Veggie,North Indian,Vegan,14,0.6,3.4,0.0,0.5,2
+Tomato,270,7,Base,North Indian,Vegan,18,0.9,3.9,0.2,1.2,5
+Onion,50,3,Base,North Indian,Vegan,40,1.1,9.3,0.1,1.7,4
+Garlic,60,2,Spice,North Indian,Vegan,149,6.4,33.1,0.5,2.1,17
+Ginger,30,1,Spice,North Indian,Vegan,80,1.8,17.8,0.8,2.0,13
+Green Chilli,25,1,Spice,North Indian,Vegan,40,2.0,9.5,0.2,1.5,7
+Cumin,25,2,Spice,North Indian,Vegan,375,18.0,44.0,22.0,10.5,168
+Coriander Powder,20,1,Spice,North Indian,Vegan,298,12.4,55.0,17.8,41.9,35
+Turmeric,18,1,Spice,North Indian,Vegan,312,9.7,67.1,3.3,21.1,27
+Red Chilli Powder,38,2,Spice,North Indian,Vegan,282,13.5,49.7,14.3,34.8,76
+Cardamom,22,1,Spice,North Indian,Vegan,311,10.8,68.5,6.7,28.0,18
+Cloves,20,1,Spice,North Indian,Vegan,274,6.0,65.5,13.0,33.9,277
+Cinnamon,15,1,Spice,North Indian,Vegan,247,4.0,80.6,1.2,53.1,10
+Bay Leaf,18,1,Spice,North Indian,Vegan,313,7.6,75.0,8.4,26.3,23
+Nutmeg,15,1,Spice,North Indian,Vegan,525,5.8,49.3,36.3,20.8,16
+Chicken (Tandoori),150,80,Protein,North Indian,Non-Vegetarian,195,29.5,2.1,7.4,0.1,85
+Lamb (Mutton),140,75,Protein,North Indian,Non-Vegetarian,258,25.6,0.0,17.3,0.0,72
+Paneer Tikka,125,9,Protein,North Indian,Vegetarian,270,19.0,3.5,20.0,0.1,310
+Egg,130,70,Protein,North Indian,Vegetarian,155,12.6,1.1,10.6,0.0,124
+Dahi (Yogurt),45,4,Base,North Indian,Vegetarian,61,3.5,4.7,3.3,0.0,46
+Lassi Base,30,2,Base,North Indian,Vegetarian,68,3.3,8.5,2.5,0.0,42
+Khoya,80,5,Base,North Indian,Vegetarian,421,18.0,43.0,20.0,0.0,130
+Makhan (White Butter),10,1,Base,North Indian,Vegetarian,740,0.8,0.1,82.0,0.0,520
+Sarson (Mustard Leaves),25,2,Veggie,North Indian,Vegan,26,2.7,4.6,0.4,3.2,20
+Besan (Gram Flour),72,5,Base,North Indian,Vegan,387,22.0,58.0,6.7,10.8,64
+Idli Batter,30,3,Base,South Indian,Vegetarian,130,5.0,25.0,1.5,1.8,220
+Dosa Batter,28,3,Base,South Indian,Vegetarian,135,4.8,26.5,1.8,1.5,210
+Sambhar Powder,40,3,Spice,South Indian,Vegan,280,12.0,45.0,8.0,18.0,180
+Rasam Powder,35,2,Spice,South Indian,Vegan,265,10.0,48.0,6.5,16.0,140
+Curry Leaves,45,2,Spice,South Indian,Vegan,108,6.1,18.7,1.0,6.4,88
+Tamarind,180,3,Base,South Indian,Vegan,239,2.8,62.5,0.6,5.1,28
+Coconut,25,1,Base,South Indian,Vegan,354,3.3,15.2,33.5,9.0,20
+Coconut Oil,5,0,Base,South Indian,Vegan,892,0.0,0.0,99.1,0.0,0
+Mustard Seeds,20,1,Spice,South Indian,Vegan,508,26.1,28.1,35.6,15.3,13
+Urad Dal (South),28,3,Protein,South Indian,Vegan,105,7.0,19.0,0.5,6.0,38
+Chana Dal (South),26,2,Protein,South Indian,Vegan,160,8.8,27.0,2.2,7.0,18
+Dried Red Chilli,40,2,Spice,South Indian,Vegan,282,12.0,50.0,10.0,28.0,76
+Asafoetida (South),15,1,Spice,South Indian,Vegan,297,4.0,67.8,1.0,4.1,80
+Drumstick (Moringa),35,2,Veggie,South Indian,Vegan,64,9.4,8.3,1.4,2.0,42
+Raw Banana,30,2,Veggie,South Indian,Vegan,89,1.3,23.4,0.1,2.6,4
+Raw Mango,40,2,Veggie,South Indian,Vegan,60,0.8,14.9,0.4,1.6,2
+Kokum,35,1,Spice,South Indian,Vegan,53,1.0,12.8,0.3,3.0,15
+Toor Dal (South),25,2,Protein,South Indian,Vegan,120,7.5,21.0,0.5,5.0,34
+Rice Flour,18,2,Base,South Indian,Vegan,366,6.0,80.0,1.4,2.4,0
+Semolina (Rava),22,2,Base,South Indian,Vegan,360,12.7,72.8,1.1,3.9,1
+Poha,20,1,Base,South Indian,Vegan,333,7.0,73.0,1.5,2.5,8
+Groundnut Oil,5,0,Base,South Indian,Vegan,884,0.0,0.0,100.0,0.0,0
+Sesame Oil (South),8,0,Base,South Indian,Vegan,884,0.0,0.0,100.0,0.0,0
+Turmeric (South),18,1,Spice,South Indian,Vegan,312,9.7,67.1,3.3,21.1,27
+Green Chilli (South),25,1,Spice,South Indian,Vegan,40,2.0,9.5,0.2,1.5,7
+Ginger (South),30,1,Spice,South Indian,Vegan,80,1.8,17.8,0.8,2.0,13
+Garlic (South),58,2,Spice,South Indian,Vegan,149,6.4,33.1,0.5,2.1,17
+Tomato (South),268,7,Base,South Indian,Vegan,18,0.9,3.9,0.2,1.2,5
+Onion (South),48,3,Base,South Indian,Vegan,40,1.1,9.3,0.1,1.7,4
+Coriander Leaves,28,2,Spice,South Indian,Vegan,23,2.1,3.7,0.5,2.8,46
+Mint,22,1,Spice,South Indian,Vegan,70,3.8,14.9,0.9,8.0,31
+Beetroot,38,3,Veggie,South Indian,Vegan,43,1.6,9.6,0.2,2.8,78
+Carrot,32,2,Veggie,South Indian,Vegan,41,0.9,9.6,0.2,2.8,69
+Beans (French),30,2,Veggie,South Indian,Vegan,31,1.8,7.0,0.2,3.4,6
+Elephant Yam,40,3,Veggie,South Indian,Vegan,118,1.5,27.9,0.2,4.1,9
+Plantain Flower,32,2,Veggie,South Indian,Vegan,51,1.6,9.9,0.6,5.7,56
+Jackfruit,55,2,Veggie,South Indian,Vegan,95,1.7,23.3,0.6,1.5,2
+Bitter Gourd,30,1,Veggie,South Indian,Vegan,17,1.0,3.7,0.2,2.8,5
+Ridge Gourd,22,1,Veggie,South Indian,Vegan,20,1.2,4.4,0.2,0.5,3
+Ash Gourd,18,1,Veggie,South Indian,Vegan,13,0.4,3.0,0.1,0.5,111
+Prawns (South),265,120,Protein,South Indian,Non-Vegetarian,99,20.4,0.9,1.5,0.0,148
+Fish (Rohu),200,100,Protein,South Indian,Non-Vegetarian,97,16.0,0.0,3.8,0.0,60
+Crab,280,115,Protein,South Indian,Non-Vegetarian,83,18.1,0.0,1.1,0.0,293
+Chicken (Chettinad),155,82,Protein,South Indian,Non-Vegetarian,190,28.0,2.5,7.0,0.1,88
+Mutton (South),142,77,Protein,South Indian,Non-Vegetarian,258,25.6,0.0,17.3,0.0,72
+Egg (South),128,68,Protein,South Indian,Vegetarian,155,12.6,1.1,10.6,0.0,124
+Paneer (South),118,7,Protein,South Indian,Vegetarian,265,18.3,1.2,20.8,0.0,28
+Peanut,55,4,Protein,South Indian,Vegan,567,25.8,16.1,49.2,8.5,18
+Cashew,48,3,Protein,South Indian,Vegetarian,553,18.2,30.2,43.9,3.3,12
+Jaggery,8,0,Base,South Indian,Vegan,383,0.4,98.0,0.1,0.0,19
+Pizza Dough,14,2,Base,Italian,Vegan,271,8.9,52.1,2.6,2.2,448
+Pasta (Spaghetti),7,1,Base,Italian,Vegan,158,5.8,31.0,0.9,1.4,6
+Pasta (Penne),7,1,Base,Italian,Vegan,158,5.8,31.0,0.9,1.4,6
+Risotto Rice,15,1,Base,Italian,Vegan,344,6.7,77.1,0.4,0.4,1
+Polenta,12,1,Base,Italian,Vegan,362,7.6,76.9,1.7,1.7,2
+Mozzarella,160,8,Protein,Italian,Vegetarian,280,28.1,2.2,17.1,0.0,627
+Parmesan,560,15,Protein,Italian,Vegetarian,431,38.5,3.2,28.6,0.0,1529
+Pecorino,420,12,Protein,Italian,Vegetarian,387,25.0,0.5,32.0,0.0,1800
+Ricotta,120,5,Protein,Italian,Vegetarian,174,11.3,3.0,13.0,0.0,84
+Burrata,155,7,Protein,Italian,Vegetarian,310,17.0,2.0,26.0,0.0,160
+Gorgonzola,380,10,Protein,Italian,Vegetarian,353,21.4,2.3,28.8,0.0,1146
+Mascarpone,140,5,Base,Italian,Vegetarian,429,4.5,4.0,42.0,0.0,54
+Prosciutto,200,90,Protein,Italian,Non-Vegetarian,215,28.5,0.3,11.0,0.0,2400
+Pancetta,185,85,Protein,Italian,Non-Vegetarian,430,14.0,0.0,41.5,0.0,1717
+Italian Sausage,165,80,Protein,Italian,Non-Vegetarian,346,19.0,1.3,29.0,0.0,1050
+Anchovies,380,120,Protein,Italian,Non-Vegetarian,210,28.9,0.0,9.7,0.0,3668
+Tuna (Canned),280,110,Protein,Italian,Non-Vegetarian,184,29.9,0.0,6.1,0.0,396
+Shrimp (Italian),240,105,Protein,Italian,Non-Vegetarian,99,20.0,0.9,1.4,0.0,148
+Beef (Mince),145,78,Protein,Italian,Non-Vegetarian,254,26.1,0.0,16.2,0.0,75
+Chicken (Italian),148,79,Protein,Italian,Non-Vegetarian,190,28.0,0.0,7.4,0.0,85
+Egg (Italian),130,70,Protein,Italian,Vegetarian,155,12.6,1.1,10.6,0.0,124
+Tomato Base,240,6,Base,Italian,Vegan,35,1.5,7.5,0.4,1.8,220
+San Marzano Tomato,290,8,Base,Italian,Vegan,20,0.9,4.2,0.2,1.1,10
+Olive Oil,8,0,Base,Italian,Vegan,884,0.0,0.0,100.0,0.0,2
+Basil,25,2,Spice,Italian,Vegan,23,3.2,2.7,0.6,1.6,4
+Oregano,30,2,Spice,Italian,Vegan,265,9.0,69.0,4.3,42.5,25
+Rosemary,22,1,Spice,Italian,Vegan,331,3.3,64.1,5.9,42.6,50
+Thyme,20,1,Spice,Italian,Vegan,276,5.6,63.9,4.5,37.0,55
+Bay Leaf (Italian),18,1,Spice,Italian,Vegan,313,7.6,75.0,8.4,26.3,23
+Garlic (Italian),58,2,Spice,Italian,Vegan,149,6.4,33.1,0.5,2.1,17
+Onion (Italian),48,3,Base,Italian,Vegan,40,1.1,9.3,0.1,1.7,4
+Zucchini,28,2,Veggie,Italian,Vegan,17,1.2,3.1,0.3,1.0,8
+Eggplant (Italian),30,2,Veggie,Italian,Vegan,25,1.0,5.9,0.2,3.0,2
+Bell Pepper,35,2,Veggie,Italian,Vegan,31,1.0,6.0,0.3,2.1,4
+Artichoke,40,3,Veggie,Italian,Vegan,47,3.3,10.5,0.2,5.4,94
+Arugula,32,2,Veggie,Italian,Vegan,25,2.6,3.7,0.7,1.6,27
+Spinach (Italian),40,3,Veggie,Italian,Vegan,23,2.9,3.6,0.4,2.2,79
+Truffle,500,35,Veggie,Italian,Vegetarian,92,9.0,13.8,0.5,7.4,60
+Porcini Mushroom,590,50,Veggie,Italian,Vegan,29,3.7,3.1,0.5,1.0,5
+White Wine Vinegar,10,0,Base,Italian,Vegan,18,0.0,0.1,0.0,0.0,8
+Balsamic Vinegar,35,2,Base,Italian,Vegan,88,0.5,17.0,0.0,0.0,23
+Capers,28,2,Spice,Italian,Vegan,23,2.4,4.9,0.9,3.2,2964
+Pine Nuts,38,3,Protein,Italian,Vegan,673,13.7,13.1,68.4,3.7,2
+Walnut,40,3,Protein,Italian,Vegan,654,15.2,13.7,65.2,6.7,2
+Sun-Dried Tomato,430,10,Base,Italian,Vegan,258,14.1,55.8,2.9,12.3,2095
+Pesto Base,120,5,Base,Italian,Vegetarian,350,10.0,6.0,33.0,2.0,480
+Cream (Italian),15,1,Base,Italian,Vegetarian,340,2.1,2.8,36.1,0.0,38
+Butter (Italian),12,1,Base,Italian,Vegetarian,717,0.9,0.1,81.1,0.0,576
+Lemon,18,1,Spice,Italian,Vegan,29,1.1,9.3,0.3,2.8,2
+Black Olive,45,2,Veggie,Italian,Vegan,145,1.0,3.8,15.3,3.2,1556
+Corn Tortilla,12,1,Base,Mexican,Vegan,218,5.7,46.0,2.5,6.0,107
+Flour Tortilla,14,2,Base,Mexican,Vegan,297,8.0,50.6,6.7,3.1,552
+Taco Shell,13,1,Base,Mexican,Vegan,468,6.0,59.9,23.4,4.0,454
+Refried Beans,65,6,Protein,Mexican,Vegan,90,5.5,15.0,1.5,5.5,310
+Black Beans,70,7,Protein,Mexican,Vegan,132,8.9,23.7,0.5,8.7,1
+Pinto Beans,68,6,Protein,Mexican,Vegan,143,9.0,26.2,0.7,9.0,1
+Avocado,18,2,Veggie,Mexican,Vegan,160,2.0,8.5,14.7,6.7,7
+Jalapeño,30,2,Spice,Mexican,Vegan,29,0.9,6.5,0.4,2.5,3
+Chipotle,95,4,Spice,Mexican,Vegan,60,2.7,11.5,2.1,6.8,50
+Ancho Chilli,75,3,Spice,Mexican,Vegan,282,12.0,50.0,10.0,28.0,76
+Guajillo Chilli,70,3,Spice,Mexican,Vegan,278,11.5,51.0,9.8,26.5,72
+Pasilla Chilli,68,3,Spice,Mexican,Vegan,275,11.0,51.0,9.5,26.0,70
+Tomatillo,140,5,Base,Mexican,Vegan,32,1.0,5.8,1.0,1.9,1
+Tomato (Mexican),255,6,Base,Mexican,Vegan,18,0.9,3.9,0.2,1.2,5
+Onion (Mexican),48,3,Base,Mexican,Vegan,40,1.1,9.3,0.1,1.7,4
+Garlic (Mexican),58,2,Spice,Mexican,Vegan,149,6.4,33.1,0.5,2.1,17
+Coriander (Mexican),25,2,Spice,Mexican,Vegan,23,2.1,3.7,0.5,2.8,46
+Cumin (Mexican),24,2,Spice,Mexican,Vegan,375,18.0,44.0,22.0,10.5,168
+Smoked Paprika,42,2,Spice,Mexican,Vegan,289,14.1,56.6,12.9,34.5,68
+Chilli Powder (Mexican),40,2,Spice,Mexican,Vegan,282,13.5,49.7,14.3,34.8,76
+Lime,16,1,Spice,Mexican,Vegan,30,0.7,10.5,0.2,2.8,2
+Oregano (Mexican),28,2,Spice,Mexican,Vegan,265,9.0,69.0,4.3,42.5,25
+Epazote,22,1,Spice,Mexican,Vegan,32,3.3,5.9,0.5,3.8,67
+Masa Harina,15,1,Base,Mexican,Vegan,354,7.7,73.0,4.2,7.3,6
+Cotija Cheese,145,8,Protein,Mexican,Vegetarian,370,22.0,4.0,30.0,0.0,1500
+Queso Fresco,130,6,Protein,Mexican,Vegetarian,300,18.0,3.0,24.0,0.0,1100
+Sour Cream,20,2,Base,Mexican,Vegetarian,193,2.4,4.6,19.4,0.0,53
+Mexican Crema,22,2,Base,Mexican,Vegetarian,225,3.0,4.0,22.0,0.0,48
+Cheddar Cheese,170,10,Protein,Mexican,Vegetarian,403,24.9,1.3,33.1,0.0,621
+Beef (Mexican),145,78,Protein,Mexican,Non-Vegetarian,254,26.1,0.0,16.2,0.0,75
+Chicken (Mexican),148,79,Protein,Mexican,Non-Vegetarian,190,28.0,0.0,7.4,0.0,85
+Pork Carnitas,160,82,Protein,Mexican,Non-Vegetarian,240,24.0,0.0,15.5,0.0,540
+Chorizo,170,85,Protein,Mexican,Non-Vegetarian,348,20.0,1.5,29.5,0.0,960
+Shrimp (Mexican),240,105,Protein,Mexican,Non-Vegetarian,99,20.0,0.9,1.4,0.0,148
+Fish Fillet (Mexican),200,98,Protein,Mexican,Non-Vegetarian,105,18.0,0.0,3.0,0.0,60
+Egg (Mexican),130,70,Protein,Mexican,Vegetarian,155,12.6,1.1,10.6,0.0,124
+Salsa Verde,80,3,Base,Mexican,Vegan,30,1.0,5.5,1.0,1.5,160
+Salsa Roja,85,4,Base,Mexican,Vegan,35,1.2,6.5,1.2,1.8,180
+Guacamole Base,20,2,Base,Mexican,Vegan,155,1.8,8.0,14.0,6.5,8
+Mole Paste,180,8,Base,Mexican,Vegetarian,470,10.0,48.0,26.0,8.0,650
+Achiote Paste,45,2,Spice,Mexican,Vegan,330,8.5,62.0,7.5,10.0,560
+Pepita (Pumpkin Seed),35,3,Protein,Mexican,Vegan,559,30.2,10.7,49.1,6.0,7
+Sunflower Seed,30,2,Protein,Mexican,Vegan,584,20.8,20.0,51.5,8.6,9
+Plantain (Mexican),28,2,Veggie,Mexican,Vegan,122,1.3,32.0,0.4,2.3,4
+Chayote,22,1,Veggie,Mexican,Vegan,24,0.8,5.9,0.1,1.7,2
+Nopales (Cactus),20,1,Veggie,Mexican,Vegan,16,1.3,3.3,0.1,2.2,21
+Huitlacoche,55,3,Veggie,Mexican,Vegan,87,9.1,13.5,0.8,6.0,20
+Chocolate (Mexican),175,5,Base,Mexican,Vegan,546,5.0,60.0,31.0,7.0,8
+Cinnamon (Mexican),15,1,Spice,Mexican,Vegan,247,4.0,80.6,1.2,53.1,10
+Vanilla,12,0,Spice,Mexican,Vegan,288,0.1,12.7,0.1,0.0,9
+Soy Sauce,420,10,Base,Indo-Chinese,Vegan,53,8.1,4.9,0.1,0.8,5765
+Dark Soy Sauce,440,10,Base,Indo-Chinese,Vegan,60,7.0,8.0,0.1,0.5,6200
+Oyster Sauce,380,25,Base,Indo-Chinese,Non-Vegetarian,105,4.0,20.0,0.3,0.5,2733
+Schezwan Sauce,180,12,Base,Indo-Chinese,Vegan,130,2.5,20.0,5.0,2.0,1800
+Chilli Garlic Sauce,185,8,Base,Indo-Chinese,Vegan,100,3.0,18.0,2.5,2.5,1600
+Hoisin Sauce,220,10,Base,Indo-Chinese,Vegan,220,4.0,42.0,4.0,2.0,1860
+Rice Vinegar,8,0,Base,Indo-Chinese,Vegan,18,0.0,0.8,0.0,0.0,8
+Sesame Oil (Chinese),8,0,Base,Indo-Chinese,Vegan,884,0.0,0.0,100.0,0.0,0
+Cornflour,12,1,Base,Indo-Chinese,Vegan,381,0.3,91.3,0.1,0.9,9
+Maida (All Purpose Flour),14,1,Base,Indo-Chinese,Vegan,364,10.3,76.3,1.0,2.7,2
+Hakka Noodles,16,2,Base,Indo-Chinese,Vegan,348,12.0,71.0,1.5,3.5,450
+Fried Rice Base,18,2,Base,Indo-Chinese,Vegan,130,2.5,28.0,0.5,0.5,180
+Spring Onion,28,2,Veggie,Indo-Chinese,Vegan,32,1.8,7.3,0.2,2.6,16
+Capsicum (Chinese),33,2,Veggie,Indo-Chinese,Vegan,31,1.0,6.0,0.3,2.1,4
+Baby Corn,30,2,Veggie,Indo-Chinese,Vegan,26,2.5,5.4,0.2,1.8,3
+Broccoli,38,3,Veggie,Indo-Chinese,Vegan,34,2.8,6.6,0.4,2.6,33
+Bok Choy,22,1,Veggie,Indo-Chinese,Vegan,13,1.5,2.2,0.2,1.0,65
+Chinese Cabbage,20,1,Veggie,Indo-Chinese,Vegan,16,1.2,3.2,0.2,1.2,9
+Bean Sprouts,25,2,Veggie,Indo-Chinese,Vegan,30,3.1,5.9,0.2,1.8,6
+Snow Peas,32,2,Veggie,Indo-Chinese,Vegan,42,2.8,7.6,0.2,2.6,4
+Water Chestnut,28,2,Veggie,Indo-Chinese,Vegan,97,2.0,23.9,0.1,3.0,14
+Bamboo Shoot,22,2,Veggie,Indo-Chinese,Vegan,27,2.6,5.2,0.3,2.2,4
+Shiitake Mushroom,570,55,Veggie,Indo-Chinese,Vegan,34,2.2,6.8,0.5,2.5,9
+Wood Ear Mushroom,450,30,Veggie,Indo-Chinese,Vegan,25,1.0,6.0,0.2,7.0,6
+Tofu (Firm),65,5,Protein,Indo-Chinese,Vegetarian,76,8.0,1.9,4.8,0.3,7
+Tofu (Silken),50,4,Protein,Indo-Chinese,Vegetarian,55,5.0,2.0,2.5,0.1,5
+Paneer (Chinese Style),118,7,Protein,Indo-Chinese,Vegetarian,265,18.3,1.2,20.8,0.0,28
+Egg (Chinese),130,70,Protein,Indo-Chinese,Vegetarian,155,12.6,1.1,10.6,0.0,124
+Chicken (Chinese),148,79,Protein,Indo-Chinese,Non-Vegetarian,190,28.0,0.0,7.4,0.0,85
+Beef (Chinese),145,78,Protein,Indo-Chinese,Non-Vegetarian,254,26.1,0.0,16.2,0.0,75
+Pork (Chinese),155,80,Protein,Indo-Chinese,Non-Vegetarian,242,27.0,0.0,14.0,0.0,68
+Prawns (Chinese),260,118,Protein,Indo-Chinese,Non-Vegetarian,99,20.4,0.9,1.5,0.0,148
+Fish Sauce,400,20,Base,Indo-Chinese,Non-Vegetarian,35,5.0,3.6,0.0,0.0,5765
+Dried Shrimp (Chinese),320,140,Protein,Indo-Chinese,Non-Vegetarian,295,62.0,0.0,3.5,0.0,3840
+Crab Paste,290,110,Protein,Indo-Chinese,Non-Vegetarian,95,14.0,2.0,3.5,0.0,1800
+Star Anise,22,1,Spice,Indo-Chinese,Vegan,337,17.6,50.0,15.9,14.6,16
+Szechuan Pepper,25,2,Spice,Indo-Chinese,Vegan,276,6.7,65.0,8.9,21.3,10
+Five Spice Powder,28,2,Spice,Indo-Chinese,Vegan,295,6.0,61.0,7.0,21.0,95
+White Pepper,22,1,Spice,Indo-Chinese,Vegan,296,10.4,68.6,2.1,26.2,5
+Ginger (Chinese),30,1,Spice,Indo-Chinese,Vegan,80,1.8,17.8,0.8,2.0,13
+Garlic (Chinese),58,2,Spice,Indo-Chinese,Vegan,149,6.4,33.1,0.5,2.1,17
+Red Chilli (Chinese),38,2,Spice,Indo-Chinese,Vegan,282,13.5,49.7,14.3,34.8,76
+Green Chilli (Chinese),25,1,Spice,Indo-Chinese,Vegan,40,2.0,9.5,0.2,1.5,7
+Lemongrass,18,1,Spice,Indo-Chinese,Vegan,99,1.8,25.3,0.5,0.0,6
+Kaffir Lime Leaves,15,1,Spice,Indo-Chinese,Vegan,88,2.0,20.0,0.5,6.0,5
+Peanut Oil,5,0,Base,Indo-Chinese,Vegan,884,0.0,0.0,100.0,0.0,0
+Chilli Oil,10,0,Base,Indo-Chinese,Vegan,900,0.0,0.0,100.0,0.0,5
+Monosodium Glutamate,600,0,Spice,Indo-Chinese,Vegan,0,0.0,0.0,0.0,0.0,12230
+MSG-Free Stock Powder,180,8,Base,Indo-Chinese,Vegan,320,18.0,50.0,4.0,2.0,9800
+Black Bean Paste,250,15,Base,Indo-Chinese,Non-Vegetarian,180,9.0,22.0,6.0,5.0,2400
+Tomato (Global),260,6,Base,Pan-India,Vegan,18,0.9,3.9,0.2,1.2,5
+Onion (Global),48,3,Base,Pan-India,Vegan,40,1.1,9.3,0.1,1.7,4
+Garlic (Global),58,2,Spice,Pan-India,Vegan,149,6.4,33.1,0.5,2.1,17
+Ginger (Global),30,1,Spice,Pan-India,Vegan,80,1.8,17.8,0.8,2.0,13
+Green Chilli (Global),25,1,Spice,Pan-India,Vegan,40,2.0,9.5,0.2,1.5,7
+Lemon,18,1,Spice,Pan-India,Vegan,29,1.1,9.3,0.3,2.8,2
+Lime (Global),16,1,Spice,Pan-India,Vegan,30,0.7,10.5,0.2,2.8,2
+Salt,0,0,Spice,Pan-India,Vegan,0,0.0,0.0,0.0,0.0,38758
+Black Pepper (Global),22,1,Spice,Pan-India,Vegan,251,10.4,63.9,3.3,25.3,20
+White Pepper (Global),22,1,Spice,Pan-India,Vegan,296,10.4,68.6,2.1,26.2,5
+Honey,8,0,Base,Pan-India,Vegan,304,0.3,82.4,0.0,0.2,4
+Sugar,0,0,Base,Pan-India,Vegan,387,0.0,100.0,0.0,0.0,1
+Brown Sugar,5,0,Base,Pan-India,Vegan,380,0.1,98.1,0.0,0.0,28
+Vinegar,5,0,Base,Pan-India,Vegan,18,0.0,0.9,0.0,0.0,2
+Apple Cider Vinegar,8,0,Base,Pan-India,Vegan,22,0.0,0.9,0.0,0.0,5
+Olive Oil (Global),8,0,Base,Pan-India,Vegan,884,0.0,0.0,100.0,0.0,2
+Sunflower Oil,5,0,Base,Pan-India,Vegan,884,0.0,0.0,100.0,0.0,0
+Vegetable Oil,5,0,Base,Pan-India,Vegan,884,0.0,0.0,100.0,0.0,0
+Coconut Milk,22,1,Base,Pan-India,Vegan,230,2.3,5.5,23.8,2.2,15
+Almond Milk,8,0,Base,Pan-India,Vegan,39,1.5,3.4,2.7,0.3,65
+Oats,7,1,Base,Pan-India,Vegan,68,2.5,12.0,1.4,1.7,2
+Quinoa,8,1,Base,Pan-India,Vegan,120,4.4,21.3,1.9,2.8,5
+Brown Rice,7,0,Base,Pan-India,Vegan,123,2.7,25.6,1.0,1.6,7
+White Rice,5,0,Base,Pan-India,Vegan,130,2.7,28.2,0.3,0.4,1
+Whole Wheat Flour,20,2,Base,Pan-India,Vegan,340,13.2,72.0,2.5,10.7,2
+Maida (Global),14,1,Base,Pan-India,Vegan,364,10.3,76.3,1.0,2.7,2
+Cornstarch,5,0,Base,Pan-India,Vegan,381,0.3,91.3,0.1,0.9,9
+Baking Soda,0,0,Base,Pan-India,Vegan,0,0.0,0.0,0.0,0.0,27360
+Baking Powder,0,0,Base,Pan-India,Vegan,53,0.0,27.7,0.0,0.2,10600
+Yeast,35,3,Base,Pan-India,Vegan,325,40.4,41.2,7.6,27.0,51
+Egg (Global),130,70,Protein,Pan-India,Vegetarian,155,12.6,1.1,10.6,0.0,124
+Butter (Global),12,1,Base,Pan-India,Vegetarian,717,0.9,0.1,81.1,0.0,576
+Cream (Global),15,1,Base,Pan-India,Vegetarian,340,2.1,2.8,36.1,0.0,38
+Milk,18,2,Base,Pan-India,Vegetarian,61,3.2,4.8,3.3,0.0,43
+Cheddar (Global),170,10,Protein,Pan-India,Vegetarian,403,24.9,1.3,33.1,0.0,621
+Tofu (Global),62,5,Protein,Pan-India,Vegan,76,8.0,1.9,4.8,0.3,7
+Tempeh,190,8,Protein,Pan-India,Vegan,193,20.3,7.6,10.8,0.0,9
+Seitan,220,10,Protein,Pan-India,Vegan,370,75.2,14.0,1.9,0.6,300
+Kidney Beans (Global),75,6,Protein,Pan-India,Vegan,337,22.5,61.3,1.1,15.2,24
+Chickpeas (Global),70,5,Protein,Pan-India,Vegan,164,8.9,27.4,2.6,7.6,24
+Lentils (Green),18,1,Protein,Pan-India,Vegan,116,9.0,20.0,0.4,8.0,6
+Lentils (Red),18,1,Protein,Pan-India,Vegan,116,9.0,20.0,0.4,8.0,6
+Almond,38,3,Protein,Pan-India,Vegan,579,21.2,21.6,49.9,12.5,1
+Walnut (Global),40,3,Protein,Pan-India,Vegan,654,15.2,13.7,65.2,6.7,2
+Cashew (Global),48,3,Protein,Pan-India,Vegan,553,18.2,30.2,43.9,3.3,12
+Flaxseed,22,2,Protein,Pan-India,Vegan,534,18.3,28.9,42.2,27.3,30
+Chia Seed,18,1,Protein,Pan-India,Vegan,486,16.5,42.1,30.7,34.4,16
+Pumpkin Seed,35,3,Protein,Pan-India,Vegan,559,30.2,10.7,49.1,6.0,7
+Sunflower Seed (Global),30,2,Protein,Pan-India,Vegan,584,20.8,20.0,51.5,8.6,9
+Dark Chocolate,180,5,Base,Pan-India,Vegan,598,7.8,45.9,42.6,10.9,20
